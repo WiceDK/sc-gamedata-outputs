@@ -1,0 +1,575 @@
+{
+  "format": 1,
+  "id": "4.10.3-2380866fb610",
+  "patch": "4.10.3",
+  "source": "sc-datamine e688135d8aa9",
+  "files": [
+    {
+      "path": "enriched/Amenities/amenities_min.json",
+      "records": 25,
+      "bytes": 6626,
+      "parts": [
+        {
+          "sha256": "27ebf488514eb77495504a88b6566fe0a076f27e0b59a826c0ee6fb23349caac",
+          "records": 25,
+          "bytes": 6652
+        }
+      ]
+    },
+    {
+      "path": "enriched/Blueprint/blueprint_min.json",
+      "records": 1631,
+      "bytes": 2725019,
+      "parts": [
+        {
+          "sha256": "74359501e082d7047cae1864b30e083b660f84e49922d6959a3946d6a035af73",
+          "records": 1631,
+          "bytes": 2726651
+        }
+      ]
+    },
+    {
+      "path": "enriched/CommodityType/commodity_type_min.json",
+      "records": 21,
+      "bytes": 4088,
+      "parts": [
+        {
+          "sha256": "5b197347e9cbbcb46cfdd224a8bc10c2137f6136373f67c18df23fba067c80c4",
+          "records": 21,
+          "bytes": 4110
+        }
+      ]
+    },
+    {
+      "path": "enriched/CraftingProperty/crafting_property_min.json",
+      "records": 29,
+      "bytes": 7269,
+      "parts": [
+        {
+          "sha256": "8cc4dff8517eca5465a93903d6c32c483c646b827a087006112fc31bbd21fb61",
+          "records": 29,
+          "bytes": 7299
+        }
+      ]
+    },
+    {
+      "path": "enriched/Creature/creature_min.json",
+      "records": 51,
+      "bytes": 387311,
+      "parts": [
+        {
+          "sha256": "4a22c14b77017e3946ed72f2f137150b73217a71b981993e4936a4a6e54737bc",
+          "records": 51,
+          "bytes": 387363
+        }
+      ]
+    },
+    {
+      "path": "enriched/Faction/faction_min.json",
+      "records": 62,
+      "bytes": 71274,
+      "parts": [
+        {
+          "sha256": "b1cbbd106b74fc5b3c8c11d74aa98545eba76c3082e126e6d38422ab9ca86260",
+          "records": 62,
+          "bytes": 71337
+        }
+      ]
+    },
+    {
+      "path": "enriched/HarvestableClustering/harvestableclustering_min.json",
+      "records": 5,
+      "bytes": 2420,
+      "parts": [
+        {
+          "sha256": "7ea890ad7865fa05d71f2b8469ed98b8f98f89c96e39ecac5dedd530a146a2fa",
+          "records": 5,
+          "bytes": 2426
+        }
+      ]
+    },
+    {
+      "path": "enriched/Item/item_min.json",
+      "records": 12472,
+      "bytes": 91148063,
+      "parts": [
+        {
+          "sha256": "ff4fa030e8feaa7a98527a74ad5aa934d7ab5e217479cfe5709de95f472b7234",
+          "records": 791,
+          "bytes": 5799252
+        },
+        {
+          "sha256": "ba4b6eaf3060aab0fe98974e25b8c4a6c7d798b608405b558926c63e16a07acb",
+          "records": 743,
+          "bytes": 5435146
+        },
+        {
+          "sha256": "6ebe26c265f34761288b54637875bd95d031a031db44a79e24390b8a5944cf8f",
+          "records": 764,
+          "bytes": 5619753
+        },
+        {
+          "sha256": "9ca7300070d5d9ff7a6689cb011b55d36dc26bc255db8c619bd5bf1fb36a6d6e",
+          "records": 839,
+          "bytes": 6152047
+        },
+        {
+          "sha256": "de6bdf708b079f2dad8fe2d30199e98b4f5455edf98cda7e6194ba5d3f8e21a9",
+          "records": 760,
+          "bytes": 5663284
+        },
+        {
+          "sha256": "767c356f8f5055e2507f1b04c375613781e796186ed104d279d0fb768bbd9d52",
+          "records": 788,
+          "bytes": 5787861
+        },
+        {
+          "sha256": "f8fb109829bcb6a4daacc83c87e7e92701cb2e33fd6914548e65340707d92906",
+          "records": 789,
+          "bytes": 5912012
+        },
+        {
+          "sha256": "d223b4944e4d1978eb6bdccd3ef542d51cf863913930d7cc705b43ded49007da",
+          "records": 797,
+          "bytes": 5825471
+        },
+        {
+          "sha256": "c721a4f5aa25d91d2e08408b6672ab79c7ac4d552601ef93886abf5c173dc600",
+          "records": 759,
+          "bytes": 5479369
+        },
+        {
+          "sha256": "03d80526596c16e26ac6bf2018986fb124f944710dc5d4305f7a1641469f47d9",
+          "records": 762,
+          "bytes": 5435185
+        },
+        {
+          "sha256": "7eb9ed450dd9f9290d9f15ac0cb8fab103503d71791ecca39f2cc8c40fe02fde",
+          "records": 813,
+          "bytes": 5867670
+        },
+        {
+          "sha256": "c830647d67fb947d4b9b0b8fc3c715cdcefbb3f5be274d19b62d929c4995bcf5",
+          "records": 801,
+          "bytes": 5822298
+        },
+        {
+          "sha256": "68cd31b1c77bdd4c440f9c36820124de6b46dbf44850121ccecda383f31cc987",
+          "records": 792,
+          "bytes": 5738413
+        },
+        {
+          "sha256": "5a84a6edcb945063df7d9e8967e0639c6d2197345dcc7afe0dd5ba4fa8bca093",
+          "records": 750,
+          "bytes": 5329680
+        },
+        {
+          "sha256": "c1c40daf6474212e9a81f279f1c29e4dde92c93e0b300cded630bb54fec74da2",
+          "records": 736,
+          "bytes": 5421576
+        },
+        {
+          "sha256": "1a98407e2551c23445e1f1e62eef58a0447a479453aa4d797e5eafdb4208b917",
+          "records": 788,
+          "bytes": 5871534
+        }
+      ]
+    },
+    {
+      "path": "enriched/ItemCatalogVisibility/item_catalog_visibility_min.json",
+      "records": 12472,
+      "bytes": 1980997,
+      "parts": [
+        {
+          "sha256": "07eca7bf313b2b87511a92a1b58b93656a5a029d999906fa35e1d7f7a94b6c32",
+          "records": 12472,
+          "bytes": 1993470
+        }
+      ]
+    },
+    {
+      "path": "enriched/ItemCategory/itemcategory_min.json",
+      "records": 12,
+      "bytes": 6823,
+      "parts": [
+        {
+          "sha256": "c68dc7100487437de5ba461bfb74a8e250c9c241bd9512efb0c18c387de84687",
+          "records": 12,
+          "bytes": 6836
+        }
+      ]
+    },
+    {
+      "path": "enriched/ItemDisplayAlias/itemdisplayalias_min.json",
+      "records": 12,
+      "bytes": 1580,
+      "parts": [
+        {
+          "sha256": "3b8682a2acf76597f21e7994fcc3a58482c1b16faa92df0ce489a7a3b0f3582e",
+          "records": 12,
+          "bytes": 1593
+        }
+      ]
+    },
+    {
+      "path": "enriched/ItemType/itemtype_min.json",
+      "records": 78,
+      "bytes": 12129,
+      "parts": [
+        {
+          "sha256": "d4f9c4b11f99fcc82b3d7984a545b6fc0f7c864e253213db6f5011917962cbbe",
+          "records": 78,
+          "bytes": 12208
+        }
+      ]
+    },
+    {
+      "path": "enriched/Jurisdiction/jurisdiction_min.json",
+      "records": 13,
+      "bytes": 19375,
+      "parts": [
+        {
+          "sha256": "3347b8834e2060cb88d8b48c091043f6975ed720de438737af589b6163de25cf",
+          "records": 13,
+          "bytes": 19389
+        }
+      ]
+    },
+    {
+      "path": "enriched/Locations/location_min.json",
+      "records": 1587,
+      "bytes": 4405969,
+      "parts": [
+        {
+          "sha256": "e0ed36d4641d22040a302b51700fa1641e1236c1c78d3cfe6352e4a1c1a80025",
+          "records": 1587,
+          "bytes": 4407557
+        }
+      ]
+    },
+    {
+      "path": "enriched/Manufacturer/manufacturer_min.json",
+      "records": 111,
+      "bytes": 67378,
+      "parts": [
+        {
+          "sha256": "1327cca20b1f96b88feb9605064b5b800aeeec8e23ce30873908adf20306825b",
+          "records": 111,
+          "bytes": 67490
+        }
+      ]
+    },
+    {
+      "path": "enriched/MineableElements/mineableelement_min.json",
+      "records": 41,
+      "bytes": 106819,
+      "parts": [
+        {
+          "sha256": "27390cd88c52e779484507384886a99e5e083714b6a854f2afa4fb032cb34418",
+          "records": 41,
+          "bytes": 106861
+        }
+      ]
+    },
+    {
+      "path": "enriched/MineableLocations/mineablelocation_min.json",
+      "records": 831,
+      "bytes": 9828786,
+      "parts": [
+        {
+          "sha256": "34df8d4e688efecd69b2ef0273f0191afaffec96eb2b5d0b8feeac0ff0f87264",
+          "records": 422,
+          "bytes": 5000257
+        },
+        {
+          "sha256": "860980f131df756ad3cd26c52e2de7ed4b4a4b19f81fde7ba6280815f29820d9",
+          "records": 409,
+          "bytes": 4829362
+        }
+      ]
+    },
+    {
+      "path": "enriched/MissionGiver/missiongiver_min.json",
+      "records": 19,
+      "bytes": 8885,
+      "parts": [
+        {
+          "sha256": "b8baaecbac83cf5b3c58fd9e98713c9be6aaae0ed656da3e103f816f95420abf",
+          "records": 19,
+          "bytes": 8905
+        }
+      ]
+    },
+    {
+      "path": "enriched/MissionLocations/mission_location_min.json",
+      "records": 1240,
+      "bytes": 847028,
+      "parts": [
+        {
+          "sha256": "138569bb305c879fd229089d110fa63f4eab9f6f81e77435c299ab9f43b0433e",
+          "records": 1240,
+          "bytes": 848269
+        }
+      ]
+    },
+    {
+      "path": "enriched/MissionRewardPool/missionrewardpool_min.json",
+      "records": 176,
+      "bytes": 93526,
+      "parts": [
+        {
+          "sha256": "cf3488e6e76c53c7a04063d958cd7e5e85846c288f18dbc9029dcee2018825f8",
+          "records": 176,
+          "bytes": 93703
+        }
+      ]
+    },
+    {
+      "path": "enriched/MissionType/missiontype_min.json",
+      "records": 42,
+      "bytes": 11378,
+      "parts": [
+        {
+          "sha256": "d873a09a53419cf7e3e05fe1aaf9c6977fd3a7a1f22912af6024306708eb9b4c",
+          "records": 42,
+          "bytes": 11421
+        }
+      ]
+    },
+    {
+      "path": "enriched/Missions/mission_min.json",
+      "records": 5039,
+      "bytes": 60829758,
+      "parts": [
+        {
+          "sha256": "f3fe6ebbc10a498ae59fda383dc74f63a715d6c546cdf80811f86d3918955554",
+          "records": 642,
+          "bytes": 7668272
+        },
+        {
+          "sha256": "33053089c89316ea3988bc331ca73056bf1bdfdc10213070cdb3962ca400046d",
+          "records": 621,
+          "bytes": 7437891
+        },
+        {
+          "sha256": "8b62dbcc2970b592b677e78027c2f831bc46e95680ca4ccec4635c966fce71df",
+          "records": 627,
+          "bytes": 7527916
+        },
+        {
+          "sha256": "7afd5c3fe114c7c656c04242caf287f4c2f53525208654e992b424bf72e3ee63",
+          "records": 619,
+          "bytes": 8107281
+        },
+        {
+          "sha256": "73df1ce7d9d3df2978012cf70ac4fa9dc5d12b3c24ba67c26e2db91c5c5318e7",
+          "records": 602,
+          "bytes": 7325891
+        },
+        {
+          "sha256": "1541a0aa2f88ad2a2f063801b98064c0437b14fe58fed5505d2b71d89ab98126",
+          "records": 624,
+          "bytes": 7515069
+        },
+        {
+          "sha256": "565c5e023181bbdc78fc10f70e0103d92cdfec77ca6907e263fdd84da0778dce",
+          "records": 647,
+          "bytes": 7693301
+        },
+        {
+          "sha256": "bdaa2786ca6146f564e4989f8d715f73d6ee77dec69485722530754f852478a7",
+          "records": 657,
+          "bytes": 7559184
+        }
+      ]
+    },
+    {
+      "path": "enriched/PowerConfig/power_config_min.json",
+      "records": 1,
+      "bytes": 417,
+      "parts": [
+        {
+          "sha256": "0b47d4dd05ebba2317c7c955d2c356763953504cfdfb43d0a997f1fa5ac631b2",
+          "records": 1,
+          "bytes": 419
+        }
+      ]
+    },
+    {
+      "path": "enriched/RefiningMethod/refiningmethod_min.json",
+      "records": 9,
+      "bytes": 5088,
+      "parts": [
+        {
+          "sha256": "d66fe1c712ab743cb9dd01d2dd1dbc12142ff391e45efb9186a422f227855688",
+          "records": 9,
+          "bytes": 5098
+        }
+      ]
+    },
+    {
+      "path": "enriched/ReputationScope/reputationscope_min.json",
+      "records": 46,
+      "bytes": 154992,
+      "parts": [
+        {
+          "sha256": "21602a79cb704089e4bc4e3403a70aff771c86525041660a107458e5715cdd99",
+          "records": 46,
+          "bytes": 155039
+        }
+      ]
+    },
+    {
+      "path": "enriched/ResourceType/resourcetype_min.json",
+      "records": 203,
+      "bytes": 310983,
+      "parts": [
+        {
+          "sha256": "0dc38b03dc8e777b8ca8274a70a3706b40c74a539a7e2b73c87849901dd2b182",
+          "records": 203,
+          "bytes": 311187
+        }
+      ]
+    },
+    {
+      "path": "enriched/ResourceTypeGroup/resourcetypegroup_min.json",
+      "records": 12,
+      "bytes": 11400,
+      "parts": [
+        {
+          "sha256": "caacebdec2ba3da4a46b5f06c2504f44aa15e205a25fb657fac7feacb80f21dc",
+          "records": 12,
+          "bytes": 11413
+        }
+      ]
+    },
+    {
+      "path": "enriched/RockCompositions/rockcomposition_min.json",
+      "records": 68,
+      "bytes": 101359,
+      "parts": [
+        {
+          "sha256": "7b78b546ca46733ac37cb394b1502207b2cbb2375d44fe73be22db41a034ff65",
+          "records": 68,
+          "bytes": 101428
+        }
+      ]
+    },
+    {
+      "path": "enriched/SalvageableClustering/salvageableclustering_min.json",
+      "records": 11,
+      "bytes": 4562,
+      "parts": [
+        {
+          "sha256": "6598b897285bc30790d0a8021bc358d3da6c7dec0930d543019cedb7c682a172",
+          "records": 11,
+          "bytes": 4574
+        }
+      ]
+    },
+    {
+      "path": "enriched/SalvageablePresets/salvageablepreset_min.json",
+      "records": 6,
+      "bytes": 3776,
+      "parts": [
+        {
+          "sha256": "56b5b0421642b27e23b8577e7aadb1a564280235d10394c4ba085b507c579887",
+          "records": 6,
+          "bytes": 3783
+        }
+      ]
+    },
+    {
+      "path": "enriched/SalvageableResources/salvageableresource_min.json",
+      "records": 4,
+      "bytes": 3741,
+      "parts": [
+        {
+          "sha256": "a483beb5a65a4c80448b6702f8f502e8a4440caa88db6bcfd7959e9c97cc24bc",
+          "records": 4,
+          "bytes": 3746
+        }
+      ]
+    },
+    {
+      "path": "enriched/ScenarioProgression/scenario_progression_min.json",
+      "records": 1,
+      "bytes": 4320,
+      "parts": [
+        {
+          "sha256": "fc3d7714fb09b159fc9efc6435e875658141eeabf0a73009b7edb025f4920e38",
+          "records": 1,
+          "bytes": 4322
+        }
+      ]
+    },
+    {
+      "path": "enriched/Shop/shop_min.json",
+      "records": 98,
+      "bytes": 46054,
+      "parts": [
+        {
+          "sha256": "64a4ea4f16dc56d3206f673e1989910437e93f4cc9aa52adcf1ade03ace3b4fb",
+          "records": 98,
+          "bytes": 46153
+        }
+      ]
+    },
+    {
+      "path": "enriched/Vehicle/vehicle_min.json",
+      "records": 297,
+      "bytes": 10371878,
+      "parts": [
+        {
+          "sha256": "593aa7a65bafd2a8bbe3e672531c6dcb87f6f609eb8b07f623e40f70c80c7355",
+          "records": 144,
+          "bytes": 5079392
+        },
+        {
+          "sha256": "5f9233f5d8b7ec05af60d1037a94f982bd17cfa0c25d1a83375e701e2ba98dbc",
+          "records": 153,
+          "bytes": 5292785
+        }
+      ]
+    },
+    {
+      "path": "indexes/enrichment/Amenities/location_amenity_min.json",
+      "records": 1304,
+      "bytes": 202973,
+      "parts": [
+        {
+          "sha256": "9655e5900822b27e66801afa006619fd92a288dd13e0b469ede22de2ec3439be",
+          "records": 1304,
+          "bytes": 204278
+        }
+      ]
+    },
+    {
+      "path": "indexes/token_index_min.json",
+      "records": 8241,
+      "bytes": 18571432,
+      "parts": [
+        {
+          "sha256": "3df2ff7690397dbd51397731d2cb13548f39fb1d44a8130025dffe45a5306a76",
+          "records": 2042,
+          "bytes": 4656491
+        },
+        {
+          "sha256": "3cacb1a59436b0c4da33fc90610ea09062c90cbcb86103132b572d19cc98d619",
+          "records": 2051,
+          "bytes": 4588190
+        },
+        {
+          "sha256": "2e6e99afc788c56afbc5c72da70f28e6d9d7a60dd24b49ae569674816542fe78",
+          "records": 2064,
+          "bytes": 4585274
+        },
+        {
+          "sha256": "6307f962eed36ca885fc866cc226c4a42e7168e160e3aed839ed045464e3f1fe",
+          "records": 2084,
+          "bytes": 4749722
+        }
+      ]
+    }
+  ]
+}

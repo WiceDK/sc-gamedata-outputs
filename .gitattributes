@@ -1,0 +1,2 @@
+# Written by sc-datamine Invoke-PushRelease.ps1 - releases are stored byte-exact; the site checks their SHA-256.
+* -text
