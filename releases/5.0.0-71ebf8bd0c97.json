@@ -2,7 +2,7 @@
   "format": 2,
   "id": "5.0.0-71ebf8bd0c97",
   "patch": "5.0.0",
-  "source": "sc-datamine ee775652ad5d-dirty",
+  "source": "sc-datamine ee775652ad5d",
   "files": [
     {
       "path": "enriched/ActorStatus/actor_status_min.json",
